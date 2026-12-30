@@ -14,6 +14,7 @@ header{position:relative;z-index:2;display:flex;align-items:center;justify-conte
 header a{min-height:44px;display:inline-flex;align-items:center;gap:12px;text-decoration:none}
 .marque{font:25px Bangers,Impact,sans-serif}.marque img{width:42px;border-radius:10px}
 .langue{text-decoration:underline;text-underline-offset:4px}
+.accueil .langue{background:var(--encre);padding:0 16px;border-radius:12px;text-decoration:none}
 .accueil{position:relative;background:linear-gradient(#4c2d89,var(--nuit) 62%);display:flex;flex-direction:column;overflow:hidden}
 .mots{position:relative;z-index:1;padding:clamp(20px,9vh,110px) max(5vw,18px) 48px;max-width:640px}
 h1{font-size:clamp(56px,8.2vw,112px);-webkit-text-stroke:.13em var(--encre);paint-order:stroke fill;transform:rotate(-3deg);transform-origin:left}
