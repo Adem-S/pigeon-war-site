@@ -1,0 +1,54 @@
+@font-face{font-family:Bangers;src:url(Bangers-Regular.ttf);font-display:swap}
+:root{color-scheme:light;--nuit:#4b427c;--nuit2:#33285f;--encre:#16131a;--papier:#fff4dc;--jaune:#ffdf1f;--rouge:#e5303f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nuit);color:var(--papier);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--jaune);outline-offset:3px;border-radius:6px}
+h1,h2,h3{font-family:Bangers,Impact,sans-serif;font-weight:400;line-height:1.03;letter-spacing:.01em;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,52px)}h3{font-size:27px}p{margin:0}
+.bande{padding:clamp(48px,7vw,92px) max(5vw,18px)}
+.dans{max-width:1160px;margin:0 auto}
+header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:16px max(5vw,18px)}
+header a{min-height:44px;display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.marque{font:25px Bangers,Impact,sans-serif}.marque img{width:42px;border-radius:10px}
+.langue{text-decoration:underline;text-underline-offset:4px}
+.accueil{position:relative;background:linear-gradient(#4c2d89,var(--nuit) 62%);display:flex;flex-direction:column;overflow:hidden}
+.mots{position:relative;z-index:1;padding:clamp(20px,9vh,110px) max(5vw,18px) 48px;max-width:640px}
+h1{font-size:clamp(56px,8.2vw,112px);-webkit-text-stroke:.13em var(--encre);paint-order:stroke fill;transform:rotate(-3deg);transform-origin:left}
+.mots p{font-size:19px;margin-top:26px;max-width:32em}
+.scene{position:relative}
+.scene img{width:100%}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(#4c2d89,transparent 14%,transparent 86%,var(--nuit))}
+.store{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:11px 22px 11px 18px;border-radius:14px;background:var(--encre);color:#fff;text-decoration:none;font-size:21px;font-weight:600;line-height:1.1}
+.store svg{width:30px}.store small{display:block;font-size:13px;font-weight:400}
+.jaune{background:var(--jaune);color:var(--encre)}
+.points{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:34px 44px;margin-top:38px}
+.points p{margin-top:8px}
+.ciel{background:#9fdcf7;color:var(--encre)}
+.images{display:flex;gap:18px;overflow-x:auto;margin-top:34px;padding:0 max(5vw,18px) 14px;scroll-snap-type:x proximity}
+.images img{flex:none;width:min(70vw,290px);border-radius:26px;border:4px solid var(--encre);scroll-snap-align:center}
+@media(min-width:1500px){.images{justify-content:center}.images img{width:232px}}
+.fin{background:var(--rouge);color:#fff}
+.fin .dans{display:flex;gap:30px;align-items:center;flex-wrap:wrap}.fin img{width:130px;border-radius:29px}.fin .store{margin-top:18px}
+footer{background:var(--encre);color:var(--papier);padding:26px max(5vw,18px);display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;font-size:15px}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+footer span{margin-right:auto}
+.page{background:var(--papier);color:var(--encre)}
+.page header{background:var(--jaune)}
+.texte{max-width:720px;margin:0 auto;padding:44px 18px 80px}
+.texte h1{font-size:clamp(42px,8vw,60px);-webkit-text-stroke:0;transform:none}
+.texte h2{font-size:28px;margin:36px 0 8px}.texte p,.texte li{margin:8px 0}.texte a{color:#5a2a9c}
+.date{color:#6c6370;font-size:15px}
+details{border-top:2px solid #e6d8b8;padding:4px 0}details:last-of-type{border-bottom:2px solid #e6d8b8}
+summary{font-weight:600;cursor:pointer;padding:12px 0}details p{padding-bottom:12px}
+@media(min-width:860px){
+.accueil{min-height:min(92vh,860px)}
+.mots{width:52%;max-width:none;padding-right:20px}
+.scene{position:absolute;right:0;top:0;bottom:0;width:50%}
+.scene img{width:100%;height:100%;object-fit:cover;object-position:50% 78%}
+.scene::after{background:linear-gradient(90deg,var(--nuit),transparent 34%),linear-gradient(transparent 82%,var(--nuit))}
+.accueil{background:var(--nuit)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
