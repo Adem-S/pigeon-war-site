@@ -8,7 +8,7 @@ const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://pigeonwar.ideonot.com';
 const DOMAINE = 'pigeonwar.ideonot.com';   // écrit le fichier CNAME
 const EMAIL = 'support@ideonot.com';   // adresse de contact publique
-const EDITEUR_ADMOB = '';      // 'pub-1234567890123456' : écrit app-ads.txt
+const EDITEUR_ADMOB = 'pub-8741930253600927';   // 'pub-1234567890123456' : écrit app-ads.txt
 const APP_STORE_ID = '';       // numéro Apple de l'app ; vide = « Bientôt »
 // -------------------
 const EDITEUR = 'Ideonot';
