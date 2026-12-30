@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 const RACINE = join(dirname(fileURLToPath(import.meta.url)), '..');
 // ---- À REMPLIR ----
-const SITE = 'https://adem-s.github.io/pigeon-war-site';   // puis https://pigeonwar.ideonot.com quand le domaine est branché
-const DOMAINE = '';            // 'pigeonwar.ideonot.com' : écrit le fichier CNAME
+const SITE = 'https://pigeonwar.ideonot.com';
+const DOMAINE = 'pigeonwar.ideonot.com';   // écrit le fichier CNAME
 const EMAIL = 'support@ideonot.com';   // adresse de contact publique
 const EDITEUR_ADMOB = '';      // 'pub-1234567890123456' : écrit app-ads.txt
 const APP_STORE_ID = '';       // numéro Apple de l'app ; vide = « Bientôt »
